@@ -1,4 +1,4 @@
-Here is a simple example:
+Here is a simple example, but in mind that some data will be **lossed** if you stop process in force.
 ```json
 {
     "pre_uninstall": [
